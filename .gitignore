@@ -1,0 +1,6 @@
+.claude/
+.venv/
+serial_logs/
+__pycache__/
+*.egg-info/
+try.py

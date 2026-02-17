@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pya2s-serial-base"
+version = "0.1.0"
+description = "Python serial communication module for A2S bench firmware"
+requires-python = ">=3.10"
+dependencies = [
+    "pyserial>=3.5",
+    "loguru>=0.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pya2s_serial_base = ["config.toml"]
